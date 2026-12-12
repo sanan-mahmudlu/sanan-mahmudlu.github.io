@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Project 1 image placeholder">
+  <rect width="800" height="500" fill="#e8eaf3"/>
+  <rect x="270" y="155" width="260" height="190" rx="18" fill="#cfd3e4"/>
+  <rect x="298" y="183" width="204" height="134" rx="8" fill="#eef0f6"/>
+  <text x="400" y="390" text-anchor="middle" fill="#7c8299" font-family="Arial, sans-serif" font-size="26">Project 1</text>
+</svg>

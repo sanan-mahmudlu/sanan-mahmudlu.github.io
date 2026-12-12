@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Hour of Code image placeholder">
+  <rect width="800" height="500" fill="#e8eaf3"/>
+  <circle cx="400" cy="230" r="110" fill="#cfd3e4"/>
+  <path d="m370 175 96 55-96 55Z" fill="#eef0f6"/>
+  <text x="400" y="390" text-anchor="middle" fill="#7c8299" font-family="Arial, sans-serif" font-size="26">Hour of Code</text>
+</svg>
