@@ -22,3 +22,11 @@ const year = document.querySelector("#year");
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+
+document.querySelectorAll("img[data-fallback]").forEach((image) => {
+  image.addEventListener("error", () => {
+    if (image.src !== new URL(image.dataset.fallback, window.location.href).href) {
+      image.src = image.dataset.fallback;
+    }
+  });
+});

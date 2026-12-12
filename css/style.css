@@ -231,6 +231,21 @@ h1, h2, p { margin-top: 0; }
 .project-label { margin-bottom: 5px; color: var(--primary); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; }
 .project-content h2 { margin-bottom: 8px; font-size: 1.25rem; }
 .project-content p:last-child { margin-bottom: 0; color: var(--muted); }
+.project-video {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 18px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #0f1118;
+}
+.project-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
 
 .site-footer { border-top: 1px solid var(--border); background: var(--surface); }
 .footer-content { min-height: 90px; display: flex; align-items: center; justify-content: space-between; }
